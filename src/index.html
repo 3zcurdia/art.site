@@ -1,7 +1,9 @@
 ---
 layout: default
-title: Irasema Ezcurdia | Art Toys, Miniaturas y Cerámica
-description: "Explora el portafolio de Irasema Ezcurdia: cerámica, miniaturas y art toys hechos a mano en Ciudad de México."
+title: Irasema Ezcurdia | Artista Plástica Mexicana — Cerámica, Miniaturas y Art Toys
+description: "Irasema Ezcurdia es una artista plástica mexicana en Ciudad de México, especializada en cerámica hecha a mano, miniaturas hiperrealistas y art toys. Descubre su obra, su filosofía sobre escala y percepción, y sus piezas únicas de colección."
+image: /assets/images/og-default.jpg
+image_alt: Obra de cerámica y miniatura de Irasema Ezcurdia, artista plástica mexicana
 ---
 
 <!-- Hero Section -->
@@ -20,7 +22,7 @@ description: "Explora el portafolio de Irasema Ezcurdia: cerámica, miniaturas y
       sizes="100vw"
       width="1920"
       height="1080"
-      alt=""
+      alt="Pieza de cerámica en miniatura de Irasema Ezcurdia, artista plástica mexicana"
       fetchpriority="high"
       decoding="async"
       class="w-full h-full object-cover opacity-40"
@@ -36,7 +38,7 @@ description: "Explora el portafolio de Irasema Ezcurdia: cerámica, miniaturas y
     <div class="mb-8 animate-fade-in-up">
       <img
         src="<%= relative_url '/assets/images/logo.webp' %>"
-        alt=""
+        alt="Logotipo de Irasema Ezcurdia, artista plástica mexicana"
         width="320"
         height="320"
         class="h-32 w-32 mx-auto shadow-romantic rounded-full border-4 border-muted-rose/30 bg-dusty-sage/10 p-2"
@@ -104,6 +106,81 @@ description: "Explora el portafolio de Irasema Ezcurdia: cerámica, miniaturas y
         />
       </svg>
     </div>
+  </div>
+</section>
+
+<!-- Bio resumida: legible para buscadores y agentes de IA -->
+<section
+  id="la-artista"
+  class="py-16 bg-warm-ivory"
+  itemscope
+  itemtype="https://schema.org/Person"
+>
+  <div class="max-w-4xl mx-auto px-4 text-center">
+    <span class="text-muted-rose text-sm uppercase tracking-widest"
+      >La artista en breve</span
+    >
+    <h2 class="font-serif text-3xl md:text-4xl text-dusty-sage mt-2 mb-6">
+      <span itemprop="name">Irasema Ezcurdia</span> —
+      <span itemprop="jobTitle">artista plástica mexicana</span>
+    </h2>
+    <p
+      class="text-gray-600 leading-relaxed max-w-3xl mx-auto"
+      itemprop="description"
+    >
+      <strong class="text-dusty-sage">Irasema Ezcurdia</strong> es una
+      <span itemprop="nationality">artista plástica mexicana</span> basada en
+      <span itemprop="address" itemscope itemtype="https://schema.org/PostalAddress"
+        ><span itemprop="addressLocality">Ciudad de México</span>,
+        <span itemprop="addressCountry">México</span></span
+      >, especializada en
+      <strong>cerámica hecha a mano, miniaturas hiperrealistas y art toys de
+        colección</strong
+      >. Su obra explora la relación entre
+      <em>escala y percepción</em>: pequeños mundos donde cada detalle invita a
+      contemplar la realidad de otra manera.
+    </p>
+    <dl
+      class="mt-8 grid sm:grid-cols-2 gap-4 text-left"
+      aria-label="Datos clave sobre la artista y su obra"
+    >
+      <div class="bg-white rounded-2xl p-5 shadow-romantic border border-muted-rose/20">
+        <dt class="font-medium text-dusty-sage mb-1">Disciplinas</dt>
+        <dd class="text-gray-600 text-sm leading-relaxed">
+          Cerámica y porcelana, miniaturas a escala 1/4, 1/6 y 1/12, art toys,
+          escultura, customización de muñecas y fotografía.
+        </dd>
+      </div>
+      <div class="bg-white rounded-2xl p-5 shadow-romantic border border-muted-rose/20">
+        <dt class="font-medium text-dusty-sage mb-1">Técnicas clave</dt>
+        <dd class="text-gray-600 text-sm leading-relaxed">
+          Modelado en arcilla polimérica y epóxica, cerámica, resina y
+          porcelana; pintado hiperrealista, tallado en madera y vitralería.
+        </dd>
+      </div>
+      <div class="bg-white rounded-2xl p-5 shadow-romantic border border-muted-rose/20">
+        <dt class="font-medium text-dusty-sage mb-1">Filosofía</dt>
+        <dd class="text-gray-600 text-sm leading-relaxed">
+          Mundos en miniatura donde cada detalle cuenta una historia y propone
+          una nueva forma de mirar lo cotidiano.
+        </dd>
+      </div>
+      <div class="bg-white rounded-2xl p-5 shadow-romantic border border-muted-rose/20">
+        <dt class="font-medium text-dusty-sage mb-1">Trayectoria</dt>
+        <dd class="text-gray-600 text-sm leading-relaxed">
+          7 años de experiencia; trabaja con Armadillo Studio y ENPEG La
+          Esmeralda (INBA); piezas en Mandarake Tokio; exposiciones en Coyoacán
+          y Harajuku.
+        </dd>
+      </div>
+    </dl>
+    <p class="mt-8">
+      <a
+        href="<%= relative_url '/sobre-mi/' %>"
+        class="text-dusty-sage hover:text-muted-rose transition-colors font-medium"
+        >Conoce su historia completa →</a
+      >
+    </p>
   </div>
 </section>
 
@@ -260,7 +337,7 @@ description: "Explora el portafolio de Irasema Ezcurdia: cerámica, miniaturas y
               sizes="(min-width: 1280px) 320px, (min-width: 1024px) 25vw, (min-width: 640px) 50vw, 90vw"
               width="<%= poster_width %>"
               height="1280"
-              alt=""
+              alt="Video del proceso de la pieza <%= title %> de Irasema Ezcurdia"
               loading="lazy"
               decoding="async"
             />
@@ -669,7 +746,7 @@ description: "Explora el portafolio de Irasema Ezcurdia: cerámica, miniaturas y
           sizes="(min-width: 640px) 384px, 90vw"
           width="1920"
           height="1080"
-          alt="Obra de Irasema Ezcurdia"
+          alt="Detalle de pieza de cerámica hecha a mano por Irasema Ezcurdia"
           loading="lazy"
           decoding="async"
           class="rounded-2xl shadow-romantic w-full max-w-sm"

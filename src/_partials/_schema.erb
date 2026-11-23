@@ -12,14 +12,29 @@
       "publisher": { "@id": "<%= absolute_url '/' %>#artist" }
     },
     {
+      "@type": "WebPage",
+      "@id": "<%= (resource.respond_to?(:absolute_url) ? resource.absolute_url : absolute_url(resource.relative_url)) %>#webpage",
+      "url": "<%= (resource.respond_to?(:absolute_url) ? resource.absolute_url : absolute_url(resource.relative_url)) %>",
+      "name": "<%= (data.title || site.metadata.title).to_s.gsub('"', '\"') %>",
+      "description": "<%= (data.description || site.metadata.description).to_s.gsub('"', '\"') %>",
+      "inLanguage": "es-MX",
+      "isPartOf": { "@id": "<%= absolute_url '/' %>#website" },
+      "about": { "@id": "<%= absolute_url '/' %>#artist" },
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": ["#la-artista", "#about"]
+      }
+    },
+    {
       "@type": "VisualArtist",
       "@id": "<%= absolute_url '/' %>#artist",
       "name": "Irasema Ezcurdia",
       "url": "<%= absolute_url '/' %>",
       "image": "<%= absolute_url '/assets/images/photo.webp' %>",
       "jobTitle": "Artista plástica y creadora audiovisual",
-      "description": "Artista plástica mexicana especializada en cerámica, miniaturas, art toys, escultura y fotografía.",
+      "description": "Irasema Ezcurdia es una artista plástica mexicana en Ciudad de México, especializada en cerámica hecha a mano, miniaturas hiperrealistas a escala 1/4, 1/6 y 1/12, art toys de colección, escultura y fotografía. Su obra explora la relación entre escala y percepción.",
       "nationality": "Mexicana",
+      "knowsLanguage": ["es", "en"],
       "email": "<%= site.metadata.email %>",
       "address": {
         "@type": "PostalAddress",
@@ -58,7 +73,46 @@
           "name": "ENPEG La Esmeralda"
         }
       ]
-    }
+    }<% if resource.relative_url == "/" %>,
+    {
+      "@type": "FAQPage",
+      "@id": "<%= absolute_url '/' %>#faq",
+      "inLanguage": "es-MX",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Quién es Irasema Ezcurdia?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Irasema Ezcurdia es una artista plástica mexicana en Ciudad de México, especializada en cerámica hecha a mano, miniaturas hiperrealistas y art toys de colección."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué tipo de obra crea?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Crea cerámica y porcelana (piezas únicas y objetos útiles), miniaturas a escala 1/4, 1/6 y 1/12 con pintado hiperrealista, art toys, escultura y customización de muñecas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuál es su filosofía artística?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Explora la relación entre escala y percepción: mundos en miniatura donde cada detalle invita a contemplar la realidad de otra manera."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo encargar una pieza personalizada?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Escríbele a irasema.ezcurdia@gmail.com o por Instagram @irasema_ezcurdia con tu idea, referencias y uso de la pieza. Acuerdan materiales, plazo y precio antes de comenzar."
+          }
+        }
+      ]
+    }<% end %>
   ]
 }
 </script>

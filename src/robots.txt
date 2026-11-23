@@ -1,4 +1,20 @@
 User-agent: *
 Allow: /
 
+# AI agents are welcome. Full artist summary at /llms.txt
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
 Sitemap: https://ezcurdia.art/sitemap.xml
